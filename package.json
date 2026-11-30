@@ -29,7 +29,7 @@
     "react-dom": "^19.2.3",
     "react-i18next": "^16.5.4",
     "three": "^0.182.0",
-    "zustand": "^5.0.11"
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
